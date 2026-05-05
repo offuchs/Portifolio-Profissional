@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- google fonts -->
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <!-- fim google fonts -->
+    <title>Contato</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="interface">
+            <div class="logo">
+                <a href="#">
+                    <img src="assets/logo_dev.png" alt="logo DEV">
+                </a>
+            </div> <!--logo-->
+            
+        <nav>
+            <ul>
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="sobre.html">SOBRE</a></li>
+            <li><a href="portfolio.html">PORTFOLIO</a></li>
+            <li><a href="contato.html">CONTATO</a></li>
+            <li><a href="login.html">LOGIN</a></li>
+        </ul>
+    </nav>
+        </div><!--interface-->
+
+    </header>
+    <main class="contato">
+        <h2>Formulário de Contato</h2>
+        <form action="envia.html" method="GET">
+            <label for="nome">Nome:</label>
+            <input type="text" id="nome" name="nome" required placeholder="Digite seu nome completo">
+
+            <label for="email">E-mail:</label>
+            <input type="email" id="email" name="email" required placeholder="exemplo@email.com">
+
+            <label for="mensagem">Mensagem:</label>
+            <textarea id="mensagem" name="mensagem" rows="5" required placeholder="Sua mensagem aqui..."></textarea>
+
+            <div class="botoes">
+                <button class="btn-contato-form" type="reset">Limpar</button>
+                <button class="btn-contato-form" type="submit">Enviar</button>
+            </div>
+        </form>
+
+        <hr style="margin: 30px 0;">
+
+        <h2>Localização do Polo</h2>
+        <div style="text-align: center;">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3693.7139057199547!2d-54.82962548732758!3d-22.212976304077888!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9489a9a70d9aa3e3%3A0xfc2fe88f470aff53!2sUNIGRAN%20-%20Centro%20Universit%C3%A1rio%20da%20Grande%20Dourados!5e0!3m2!1spt-BR!2sus!4v1775170118856!5m2!1spt-BR!2sus" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+        
+        <div class="audio-player">
+            <audio controls id="audio-portfolio">
+                <source src="assets/audio.mp3" type="audio/mpeg">
+                Seu navegador não suporta a tag de áudio.
+            </audio>
+
+        <p>&copy; 343.6437 - Felipe Fuchs | <a href="index.html" style="color: #ffffff;">Voltar para home</a></p>
+        </div>
+    </div>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
